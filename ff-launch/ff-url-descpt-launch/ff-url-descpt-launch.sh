@@ -60,7 +60,7 @@ if [ $# -eq 1 ]; then
 	fi
 fi
 
-while IFS= read -r LINE; do
+while read -r LINE; do
 	if [ "${#LINE}" -lt 2 ]; then
 		continue
 	fi
