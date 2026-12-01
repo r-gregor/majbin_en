@@ -51,9 +51,9 @@ printf "\n[i] getting today's entries:"
 printf "\tin '%s'\n" "${SRCDIR}"
 printf "\tafter: ${HR}:00:00 on %s\n" "${DEJT}"
 
-read -r -p "[?] continue? (y/Y)" ans
+read -r -p "[?] continue? (y/n)" ans
 
-if [ ! "${ans}" == "Y" ] && [ ! "${ans}" == "y" ]; then
+if [ ! "${ans,,}" == "Y" ]; then
 	printf "\n"
 	exit 1
 fi

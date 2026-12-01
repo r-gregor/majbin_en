@@ -78,9 +78,9 @@ for FJL in "${fjls[@]}"; do
 done
 printf "\n"
 
-read -r -p "[?] procede (y/Y)?  " choice
+read -r -p "[?] procede (y/n)?  " choice
 
-if [ "$choice" = "y" ] || [ "$choice" = "Y" ]; then
+if [ "${choice,,}" == "y" ]; then
 	for FJL in "${fjls[@]}"; do
 		cp -irv "${FJL}" $(echo "${majfjls_dst}" | sed 's/\/$//')/$(echo "${FJL} "| sed "s:${majfjls_src}::" | sed "s:^/::")
 	done

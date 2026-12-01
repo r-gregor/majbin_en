@@ -103,7 +103,7 @@ if [ ! -f "${src}" ]; then
 	exit 1
 fi
 
-read -r -p "[?] create custom destination file (y/Y or n/N)? " ans
+read -r -p "[?] create custom destination file (y/n)? " ans
 
 case "${ans}" in
 	y|Y)

@@ -101,15 +101,15 @@ for DST in "${dest_dirs[@]}"; do
 	for selection3 in "${selections[@]}"; do
 		if [ -d "${selection3}" ]; then
 			if [ -d "${UPDTDIR}/${selection3}" ]; then
-				read -r -p "[?] overwrite existing directory: ${DST%/}/${selection3} (y/Y)? " ans
-				if [ "${ans}" == "y" ] || [ "${ans}" == "Y" ]; then
+				read -r -p "[?] overwrite existing directory: ${DST%/}/${selection3} (y/n)? " ans
+				if [ "${ans,,}" == "y" ]; then
 					/usr/bin/cp -vr "${selection3}" "${UPDTDIR}"/
 				else
 					continue
 				fi
 			else
-				read -r -p "[?] copy directory ${selection3} into: ${DST%/}/ (y/Y)? " ans
-				if [ "${ans}" == "y" ] || [ "${ans}" == "Y" ]; then
+				read -r -p "[?] copy directory ${selection3} into: ${DST%/}/ (y/n)? " ans
+				if [ "${ans,,}" == "y" ]; then
 					/usr/bin/cp -vr "${selection3}" "${UPDTDIR}"/
 				else
 					continue
