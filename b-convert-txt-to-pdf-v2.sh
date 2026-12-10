@@ -1,5 +1,5 @@
 #! /bin/bash
-# filename: b-convert-txt-to-pdf.sh
+# fname: b-convert-txt-to-pdf.sh
 # descpt: convert txt file into pdf inside ./0_converted_to_PDF directory
 # 20220926 v2: changed so it can compile all ascii files (.c, .go, .py, .java, ...)
 # !!! It requires enscript and ghostscript apps to be installed !!!

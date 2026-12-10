@@ -1,5 +1,5 @@
 #! /usr/bin/env bash
-# filename: clean-and-replace-fname-case.sh
+# fname: clean-and-replace-fname-case.sh
 # descpt: cleans filename (hanges all letters to LOWERCASE, with underscores) and offers to rename it
 # 20260928
 # last: 20260928

@@ -1,5 +1,5 @@
 #! /usr/bin/env bash
-# filename: check4emptyd.sh
+# fname: check4emptyd.sh
 # descpt: check for empty directories
 # 20260928
 # last: 20260928

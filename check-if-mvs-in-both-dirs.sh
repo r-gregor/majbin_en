@@ -1,5 +1,5 @@
 #! /usr/bin/env bash
-# filename: check_if_mvs_in_both_dirs.sh
+# fname: check_if_mvs_in_both_dirs.sh
 # descpt: check if movie is in both Seivom/ and Movies/ directory
 # 20240422_d:  - added check if parameter is 4-digit year
 #              - and 'all' as parameter to check all durectories

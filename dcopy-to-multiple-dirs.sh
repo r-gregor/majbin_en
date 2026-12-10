@@ -1,5 +1,5 @@
 #! /usr/bin/env bash
-# filename: dcopy-to-multiple-dirs.sh
+# fname: dcopy-to-multiple-dirs.sh
 # descpt: copy selected dirs to multiple directories. Add each source dir with option -s and each dest direcory with option -d
 # 20260506 v1 -- copy selected dirs to multiple directories. Add each source dir with option -s
 #                and each dest direcory with option -d

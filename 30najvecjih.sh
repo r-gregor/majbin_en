@@ -1,5 +1,5 @@
 #! /bin/bash
-# filename: 30najvecjih.sh
+# fname: 30najvecjih.sh
 # descpt: displays 30 largest files sorted by space usage
 # 20260928
 # last: 20260928

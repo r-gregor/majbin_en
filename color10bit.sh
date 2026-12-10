@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# filename: color10bit.sh
+# fname: color10bit.sh
 # descpt: test if terminal is truecolor
 # 20260928
 # last: 20260928
