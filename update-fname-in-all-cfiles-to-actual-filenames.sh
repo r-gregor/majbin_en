@@ -9,12 +9,12 @@
 grep ' * fname' ./**c
 read -r -p "[?] ok?"
 
-for FFF in *c; do echo $FFF; sed -n "s/ \* fname: .*/ * fname: $FFF/p" $FFF; done | less
+for FFF in *c; do echo $FFF; sed -n "s/ \* fname: .*/ * fname: $FFF/p" $FFF; done
 read -r -p "[?] ok?"
 
-for FFF in *c; do echo $FFF; grep ' * fname' $FFF; sed -n "s/ \* fname: .*/ * fname: $FFF/p" $FFF; done | less
+for FFF in *c; do echo $FFF; grep ' * fname' $FFF; sed -n "s/ \* fname: .*/ * fname: $FFF/p" $FFF; done
 read -r -p "[?] ok?"
 
 for FFF in *c; do sed -i "s/ \* fname: .*/ * fname: $FFF/" $FFF; done
-for FFF in *c; do echo $FFF; grep ' * fname' $FFF; sed -n "s/ \* fname: .*/ * fname: $FFF/p" $FFF; done | less
+for FFF in *c; do echo $FFF; grep ' * fname' $FFF; sed -n "s/ \* fname: .*/ * fname: $FFF/p" $FFF; done
 
