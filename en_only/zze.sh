@@ -161,7 +161,7 @@ PRINT-on-SCREEN
 			;;
 		
 		"my" | "MY")
-			cygstart /c/users/gregor.redelonghi/majstaf_en/majprogs_en/cygwin64/bin/mintty.exe -p 300,40 -s 180,40 -
+			cygstart /c/users/gregor.redelonghi/majstaf_en/majprogs_en/cygwin64_3/bin/mintty.exe -s 180,40 -
 			
 			;;
 		
