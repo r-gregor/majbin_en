@@ -8,7 +8,7 @@
 unset unixpath
 unset rest
 
-if [ $# -lt 1 ];
+if [ $# -lt 1 ]; then
 	printf "[e] must supply unixpath and/or options\n\n"
 	exit 1
 else
