@@ -91,13 +91,10 @@ else
 fi
 
 dest="$PWD"
-
-# destination ...
 fdest="${PWD}"
 printf "[i] Destination: ${fdest}/${ffname}\n"
 
 read -r -p "[?] continue ?"
-
 cd "${fdest}"
 touch "${ffname}"
 
