@@ -6,7 +6,7 @@
 # ---
 
 # === GLOBALS ===
-CURRYR=2026
+CURRYR=2027
 
 declare -a DESTS=("/c/Users/gregor.redelonghi/${CURRYR}/_${CURRYR}_1_PROJEKTI" \
                   "~/majstaf/majscripts" \

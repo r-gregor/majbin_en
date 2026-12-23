@@ -6,7 +6,8 @@
 # ---
 
 # === GLOBALS ===
-CURRYR=2026
+CURRYR=2027
+
 SRC="/c/Users/gregor.redelonghi/${CURRYR}/Tehnicne-zahteve_2026/Tehnicne-zahteve_2026-10"
 DST="mega_gren:ENERGETIKA/Tehnicne-zahteve_2026/Tehnicne-zahteve_2026-10"
 

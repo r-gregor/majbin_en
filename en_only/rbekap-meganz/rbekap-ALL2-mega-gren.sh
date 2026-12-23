@@ -6,7 +6,7 @@
 # ---
 
 # === GLOBALS ===
-CURRYR=2026
+CURRYR=2027
 
 declare -a DESTS=("/c/Users/gregor.redelonghi/${CURRYR}/_${CURRYR}_1_PROJEKTI" \
                   "~/majstaf/majscripts" \
@@ -14,7 +14,7 @@ declare -a DESTS=("/c/Users/gregor.redelonghi/${CURRYR}/_${CURRYR}_1_PROJEKTI" \
                   "~/majstaf/majbookmarks" \
                   "~/majstaf/majtoolbox" \
                   "/c/Users/gregor.redelonghi/Downloads/__ARHIVIRAJ" \
-                  "/c/Users/gregor.redelonghi/${CURRYR}/Tehnicne-zahteve_2026/Tehnicne-zahteve_2026-04" \
+                  "/c/Users/gregor.redelonghi/${CURRYR}/Tehnicne-zahteve_2026/Tehnicne-zahteve_2026-10" \
                   "/h/${CURRYR}/_${CURRYR}_podloge")
 
 # === MAIN ===

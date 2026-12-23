@@ -6,7 +6,8 @@
 # ---
 
 # === GLOBALS ===
-CURRYR=2026
+CURRYR=2027
+
 SRC="/c/Users/gregor.redelonghi/${CURRYR}/_${CURRYR}_1_PROJEKTI"
 DST="mega_gren:ENERGETIKA/_${CURRYR}_1_PROJEKTI"
 

@@ -6,7 +6,8 @@
 # ---
 
 # === GLOBALS ===
-CURRYR=2026
+CURRYR=2027
+
 SRC="/h/${CURRYR}/_${CURRYR}_podloge"
 DST="mega_gren:ENERGETIKA/h_${CURRYR}_podloge"
 

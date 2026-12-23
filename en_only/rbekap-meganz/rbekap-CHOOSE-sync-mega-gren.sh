@@ -6,8 +6,9 @@
 # ---
 
 # === GLOBALS ===
+CURRYR=2027
+
 SRCDIR="$(dirname "$(realpath "${BASH_SOURCE[0]}")")"
-CURRYR=2026
 
 declare -A dsts=(["BOOKMARKS"]="rbekap-BOOKMARKS-sync-mega-gren" \
                   ["DOWNLOADS"]="rbekap-DOWNLOADS-copy-mega-gren" \

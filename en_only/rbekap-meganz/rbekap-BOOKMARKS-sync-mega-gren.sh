@@ -6,7 +6,8 @@
 # ---
 
 # === GLOBALS ===
-CURRYR=2026
+CURRYR=2027
+
 SRC="${HOME}/majstaf/majbookmarks/"
 DST="mega_gren:ENERGETIKA/majbookmarks"
 
